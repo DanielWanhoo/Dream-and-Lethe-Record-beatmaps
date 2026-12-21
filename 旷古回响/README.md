@@ -16,7 +16,7 @@
 
 | 文件 | 说明 | 大小 |
 | --- | --- | --- |
-| [Dream and Lethe Record - Kuang Gu Hui Xiang -ver0 (DanielWanhoo).osz](https://github.com/DanielWanhoo/Dream-and-Lethe-Record-beatmaps/releases/download/kuang-gu-hui-xiang-ver0/Dream%20and%20Lethe%20Record%20-%20Kuang%20Gu%20Hui%20Xiang%20-ver0%20%28DanielWanhoo%29.osz) | osu!mania 4K 谱面包，含 `normal` 难度的 ver0 谱面、音频、背景和视频 | 约 241.8 MB |
+| [Dream and Lethe Record - Kuang Gu Hui Xiang -ver0 (DanielWanhoo).osz](https://github.com/DanielWanhoo/Dream-and-Lethe-Record-beatmaps/releases/download/kuang-gu-hui-xiang-ver0/Dream.and.Lethe.Record.-.Kuang.Gu.Hui.Xiang.-ver0.DanielWanhoo.osz) | osu!mania 4K 谱面包，含 `normal` 难度的 ver0 谱面、音频、背景和视频 | 约 241.8 MB |
 | [demo-kghx-om4k.mp4](https://github.com/DanielWanhoo/Dream-and-Lethe-Record-beatmaps/releases/download/kuang-gu-hui-xiang-ver0/demo-kghx-om4k.mp4) | 配套 Demo 视频（约 5 分 48 秒） | 约 2.00 GB |
 
 > 这是个人新手练习作品，非官方发布。版权与使用声明见 [仓库首页](../README.md#声明)。
